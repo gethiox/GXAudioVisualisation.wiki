@@ -12,5 +12,6 @@
 
 5. Awesome effect! \o/
 
-more hints coming soon :v
+more hints coming soon :v 
+
 [Tercja Wiki](https://github.com/Xevaquor/GXAudioVisualisation/wiki/Tercja)
