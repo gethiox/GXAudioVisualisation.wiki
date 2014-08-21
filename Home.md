@@ -11,3 +11,5 @@
 4. …
 
 5. Awesome effect! \o/
+
+[Tercja Wiki](https://github.com/Xevaquor/GXAudioVisualisation/wiki/Tercja)
