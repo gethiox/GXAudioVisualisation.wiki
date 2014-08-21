@@ -1,6 +1,6 @@
-Welcome to the GXAudioVisualisation wiki!
+**Welcome to the GXAudioVisualisation wiki!**
 
-![](https://raw.githubusercontent.com/gethiox/GXAudioVisualisation/master/panel-0.99vRC3.png)
+![](https://raw.githubusercontent.com/gethiox/GXAudioVisualisation/master/panel-1.0.png)
 
 1. At first you just need press "Create Visualizer Base" in Properties Window > Scene.
 
@@ -8,4 +8,6 @@ Welcome to the GXAudioVisualisation wiki!
 
 3. At last (or not, you can press it in any time) you need to configure "Channels to bake…" box and press "(re)Bake animation data"
 
-…and this is all what I have for you, stay tuned! :v
+4. …
+
+5. Awesome effect! \o/
